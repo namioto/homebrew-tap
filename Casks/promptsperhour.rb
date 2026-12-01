@@ -1,6 +1,6 @@
 cask "promptsperhour" do
-  version "0.1.0"
-  sha256 "e64bdc178b62f49c7e73aea9d4b35980e632e981b811ad52f8e7d805ab42fe57"
+  version "0.2.0"
+  sha256 "f22e6dba77b3742aa7abf599445b5ec4c674ae81abf38fc30bb9281e24586e6d"
 
   url "https://github.com/namioto/promptsperhour/releases/download/v#{version}/PromptsPerHour-#{version}.zip"
   name "PromptsPerHour"
